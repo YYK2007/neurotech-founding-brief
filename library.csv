@@ -47,6 +47,7 @@ name,kind,source
 "FlyEM male nervous system","Dataset","https://male-cns.janelia.org/"
 "FlyWire adult fly brain","Dataset","https://zenodo.org/records/10676866"
 "MICrONS cortical cubic millimeter","Dataset","https://www.microns-explorer.org/cortical-mm3"
+"BICCN mouse brain anatomy","Dataset","https://braincircuits.info/pages/data"
 "Brian 2","Tool","https://brian2.readthedocs.io/en/stable/"
 "Jaxley","Tool","https://jaxley.readthedocs.io/en/stable/"
 "ModelDB","Tool","https://github.com/ModelDBRepository"
