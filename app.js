@@ -320,6 +320,7 @@ function resourcePanel(id) {
     external(r.reference,r.link)+'</div>'+
     (r.info?'<p>'+htmlEscape(r.info)+'</p>':'')+
     (r.terms?'<p>'+htmlEscape(r.terms)+'</p>':'')+
+    (r.reading?'<h3>Companion reading</h3><p>'+external(r.reading.url,r.reading.title)+'</p><p>'+htmlEscape(r.reading.description)+'</p>':'')+
     (r.related?'<h3>Related resources</h3>'+r.related.split(' ').map(relatedLink).join(''):'');
 }
 function areaButtons() {
