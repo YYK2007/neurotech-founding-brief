@@ -17,6 +17,7 @@ name,kind,source
 "neuromaps","Tool","https://github.com/netneurolab/neuromaps"
 "NiBabel","Tool","https://nipy.org/nibabel/"
 "Nilearn","Tool","https://nilearn.github.io/stable/"
+"twsim","Tool","https://github.com/adamcohenhillel/ultrasound-brain-sensing-simulator"
 "Narratives","Dataset","https://openneuro.org/datasets/ds002345"
 "Natural Scenes Dataset","Dataset","https://naturalscenesdataset.org/"
 "THINGS-fMRI","Dataset","https://openneuro.org/datasets/ds004192"
